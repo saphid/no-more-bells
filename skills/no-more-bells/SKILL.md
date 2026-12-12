@@ -1,9 +1,9 @@
 ---
-name: astra-anti-slop
+name: no-more-bells
 description: Use when asked to avoid, audit or remove recurring Astra visual and musical defaults in a creative brief, game, animation, film, interface or soundtrack.
 ---
 
-# Astra anti-slop
+# No More Bells
 
 Preserve the brief. Find choices that could move unchanged into an unrelated project, then replace them with choices that belong here.
 

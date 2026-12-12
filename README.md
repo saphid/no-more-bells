@@ -1,4 +1,4 @@
-# Astra Anti-Slop
+# No More Bells
 
 An agent skill for catching the creative choices that make unrelated GPT-6.3 Astra demos look and sound alike.
 
@@ -7,18 +7,18 @@ An agent skill for catching the creative choices that make unrelated GPT-6.3 Ast
 ## Use it
 
 ```sh
-npx skills add saphid/astra-anti-slop --skill astra-anti-slop
+npx skills add saphid/no-more-bells --skill no-more-bells
 ```
 
-Or copy [the skill folder](skills/astra-anti-slop) into your agent’s skills directory. No skill support? Paste [SKILL.md](skills/astra-anti-slop/SKILL.md) into your conversation. This is a set of creative editing instructions, not an automatic media filter.
+Or copy [the skill folder](skills/no-more-bells) into your agent’s skills directory. No skill support? Paste [SKILL.md](skills/no-more-bells/SKILL.md) into your conversation. This is a set of creative editing instructions, not an automatic media filter.
 
-- **Before building:** “Use astra-anti-slop on this underwater exploration game. Give me three directions that differ in silhouette, camera and sound. Keep the deep-sea setting.”
-- **Review only:** “Use astra-anti-slop to audit this recording. Give me timestamps and alternatives. Don’t edit anything.”
-- **Make changes:** “Use astra-anti-slop to revise the opening and pickup sounds. Keep the controls, timing and accessibility cues intact. Show me what changed.”
+- **Before building:** “Use no-more-bells on this underwater exploration game. Give me three directions that differ in silhouette, camera and sound. Keep the deep-sea setting.”
+- **Review only:** “Use no-more-bells to audit this recording. Give me timestamps and alternatives. Don’t edit anything.”
+- **Make changes:** “Use no-more-bells to revise the opening and pickup sounds. Keep the controls, timing and accessibility cues intact. Show me what changed.”
 
 ## Help improve the list
 
-[Suggest a pattern](https://github.com/saphid/astra-anti-slop/issues/new?template=pattern.md) · [Comment on reports](https://github.com/saphid/astra-anti-slop/issues) · [Edit the skill](https://github.com/saphid/astra-anti-slop/edit/main/skills/astra-anti-slop/SKILL.md)
+[Suggest a pattern](https://github.com/saphid/no-more-bells/issues/new?template=pattern.md) · [Comment on reports](https://github.com/saphid/no-more-bells/issues) · [Edit the skill](https://github.com/saphid/no-more-bells/edit/main/skills/no-more-bells/SKILL.md)
 
 One example is enough to start a discussion. For a recurring pattern, two unrelated builds are better. Link originals with timestamps, note what the prompt required if known, and suggest a replacement. Counterexamples and better wording are welcome. Fork and open a pull request for direct changes.
 
